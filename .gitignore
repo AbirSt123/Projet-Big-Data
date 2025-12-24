@@ -1,0 +1,12 @@
+# Scala / Metals / Bloop
+.metals/
+.bloop/
+.scala-build/
+
+# Logs & temp
+logs/
+target/
+
+# OS
+.DS_Store
+Thumbs.db
